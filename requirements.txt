@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+python-multipart
+pdfplumber
+sentence-transformers
+scikit-learn
+bcrypt
+pydantic
