@@ -13,7 +13,7 @@ from matcher import match_resume_to_jobs
 
 SECRET = os.getenv("SECRET_KEY", secrets.token_hex(32)).encode()
 app = FastAPI(title="JobMatcher")
-app.add_middleware(CORSMiddleware, allow_origins=os.getenv("CORS_ORIGINS", "http://localhost:5173").split(","),
+app.add_middleware(CORSMiddleware, allow_origins=os.getenv("CORS_ORIGINS", "quiet-cajeta-a693a3.netlify.app").split(","),
                    allow_methods=["*"], allow_headers=["*"])
 models.Base.metadata.create_all(bind=engine)
 
